@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Frontend Mentor | Recipe page</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: hsl(30, 54%, 90%);
+      color: hsl(30, 10%, 34%);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 720px;
+      background-color: hsl(0, 0%, 100%);
+      margin: 2rem auto;
+      padding: 2rem;
+      border-radius: 16px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+    }
+
+    h1 {
+      font-family: 'Young Serif', serif;
+      font-size: 2.2rem;
+      color: hsl(24, 5%, 18%);
+      margin-bottom: 1rem;
+    }
+
+    h2 {
+      font-family: 'Young Serif', serif;
+      color: hsl(14, 45%, 36%);
+      margin: 2rem 0 1rem;
+    }
+
+    p {
+      font-size: 16px;
+      margin-bottom: 1.5rem;
+    }
+
+    .prep {
+      background-color: hsl(330, 100%, 98%);
+      padding: 1.5rem;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+
+    .prep h3 {
+      color: hsl(332, 51%, 32%);
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+
+    ul, ol {
+      padding-left: 1.2rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid hsl(30, 18%, 87%);
+      margin: 2rem 0;
+    }
+
+    .nutrition-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.5rem 0;
+    }
+
+    .nutrition-row span {
+      color: hsl(14, 45%, 36%);
+      font-weight: 700;
+    }
+
+    /* MOBILE */
+    @media (max-width: 375px) {
+      .container {
+        margin: 0;
+        border-radius: 0;
+        padding: 1.5rem;
+      }
+
+      img {
+        border-radius: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+    <img src="./assets/images/image-omelette.jpeg" alt="Omelette" />
+
+    <h1>Simple Omelette Recipe</h1>
+
+    <p>
+      An easy and quick dish, perfect for any meal. This classic omelette combines
+      beaten eggs cooked to perfection, optionally filled with your choice of
+      cheese, vegetables, or meats.
+    </p>
+
+    <section class="prep">
+      <h3>Preparation time</h3>
+      <ul>
+        <li><strong>Total:</strong> Approximately 10 minutes</li>
+        <li><strong>Preparation:</strong> 5 minutes</li>
+        <li><strong>Cooking:</strong> 5 minutes</li>
+      </ul>
+    </section>
+
+    <h2>Ingredients</h2>
+    <ul>
+      <li>2–3 large eggs</li>
+      <li>Salt, to taste</li>
+      <li>Pepper, to taste</li>
+      <li>1 tablespoon of butter or oil</li>
+      <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+    </ul>
+
+    <hr />
+
+    <h2>Instructions</h2>
+    <ol>
+      <li><strong>Beat the eggs:</strong> Beat with salt and pepper until mixed.</li>
+      <li><strong>Heat the pan:</strong> Add butter or oil to a pan.</li>
+      <li><strong>Cook the omelette:</strong> Pour eggs and tilt pan.</li>
+      <li><strong>Add fillings:</strong> Sprinkle fillings on one side.</li>
+      <li><strong>Fold and serve:</strong> Fold and cook briefly.</li>
+      <li><strong>Enjoy:</strong> Serve hot.</li>
+    </ol>
+
+    <hr />
+
+    <h2>Nutrition</h2>
+    <p>The table below shows nutritional values per serving.</p>
+
+    <div class="nutrition-row">
+      <div>Calories</div>
+      <span>277kcal</span>
+    </div>
+    <hr>
+
+    <div class="nutrition-row">
+      <div>Carbs</div>
+      <span>0g</span>
+    </div>
+    <hr>
+
+    <div class="nutrition-row">
+      <div>Protein</div>
+      <span>20g</span>
+    </div>
+    <hr>
+
+    <div class="nutrition-row">
+      <div>Fat</div>
+      <span>22g</span>
+    </div>
+  </main>
+
+</body>
+</html>
